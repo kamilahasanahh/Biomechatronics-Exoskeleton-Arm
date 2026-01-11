@@ -24,7 +24,7 @@ An Arduino-based wearable prototype designed to monitor and detect abnormal hand
 
 <div align="center">
   <br>
-  <img width="1631" height="1111" alt="3d ss" src="https://github.com/user-attachments/assets/cdd3a03c-5547-4ee6-9531-30391197eb63" />
+  <img width="1631" height="1111" alt="3d ss" src="https://github.com/user-attachments/assets/5237596f-6127-4d95-a99b-fabc143e3efe" />
   <br>
 </div>
 
@@ -32,7 +32,7 @@ An Arduino-based wearable prototype designed to monitor and detect abnormal hand
 
 <div align="center">
   <br>
-  <img width="688" height="558" alt="rangkaian" src="https://github.com/user-attachments/assets/e6b1983c-5d50-46fb-904a-dc012db1d535" />
+  <img width="688" height="558" alt="rangkaian" src="https://github.com/user-attachments/assets/6a5dd149-b3e6-4e6d-b578-1a526989a8a5" />
   <br>
 </div>
 
